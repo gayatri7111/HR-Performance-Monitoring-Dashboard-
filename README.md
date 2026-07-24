@@ -185,4 +185,4 @@ Key Insights
 📚 The organization has invested heavily in employee training, with a large cumulative number of training sessions and service years, demonstrating a focus on continuous learning and workforce development.
 🔍 Employee-level drill-down enables HR managers to identify high-performing individuals, compare training participation, and support performance reviews with detailed operational data.
 
-screenshot - 
+screenshot - https://github.com/gayatri7111/HR-Performance-Monitoring-Dashboard-/blob/main/Dashboard%20.png
