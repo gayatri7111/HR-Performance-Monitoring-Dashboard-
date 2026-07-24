@@ -4,12 +4,14 @@
 HR-Performance-Monitoring-Dashboard
 An Interactive Power BI Dashboard for Workforce Performance, Training, and HR Analytics
 
-3. Short Description / Purpose
+2. Short Description / Purpose
+
 The HR Performance Monitoring Dashboard is an interactive Power BI project designed to help HR professionals monitor employee performance, workforce distribution, training effectiveness, departmental achievements, and regional employee presence. It transforms raw HR data into meaningful business insights, enabling organizations to make informed decisions related to employee development, performance evaluation, and workforce planning.
 
 This dashboard provides a centralized view of key HR metrics through interactive visualizations, filters, maps, and KPIs, allowing management to quickly identify trends, high-performing departments, and areas that require improvement.
 
 3. Tech Stack
+
 Technology	Purpose
 Power BI Desktop	Dashboard Development & Data Visualization
 Power Query	Data Cleaning & Transformation
@@ -18,7 +20,7 @@ Microsoft Excel / CSV	Data Source
 Bing Maps (Power BI)	Geographic Employee Distribution
 Power BI Visualizations	Interactive Charts, Cards, Maps, Slicers, Tables
 
-4. Data Source
+5. Data Source
 The dashboard is built using a structured HR Analytics Dataset containing employee-level information such as:
 
 Employee ID
