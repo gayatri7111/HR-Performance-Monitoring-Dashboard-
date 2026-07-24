@@ -1,191 +1,291 @@
-# HR-Performance-Monitoring-Dashboard-
-1. Project Title / Headline
+# 📊 HR Performance Monitoring Dashboard | Power BI
 
-HR-Performance-Monitoring-Dashboard
-An Interactive Power BI Dashboard for Workforce Performance, Training, and HR Analytics
+An interactive **Power BI dashboard** that provides comprehensive insights into employee performance, departmental achievements, workforce distribution, training effectiveness, and HR analytics. The dashboard enables HR professionals and business leaders to monitor key HR metrics, identify performance trends, and make data-driven workforce decisions.
 
-2. Short Description / Purpose
+---
 
-The HR Performance Monitoring Dashboard is an interactive Power BI project designed to help HR professionals monitor employee performance, workforce distribution, training effectiveness, departmental achievements, and regional employee presence. It transforms raw HR data into meaningful business insights, enabling organizations to make informed decisions related to employee development, performance evaluation, and workforce planning.
+# 📖 Table of Contents
 
-This dashboard provides a centralized view of key HR metrics through interactive visualizations, filters, maps, and KPIs, allowing management to quickly identify trends, high-performing departments, and areas that require improvement.
+- [Project Overview](#-project-overview)
+- [Purpose](#-purpose)
+- [Tech Stack](#-tech-stack)
+- [Data Source](#-data-source)
+- [Features & Highlights](#-features--highlights)
+- [Dashboard Preview](#-dashboard-preview)
+- [Business Problem](#-business-problem)
+- [Dashboard Goal](#-dashboard-goal)
+- [Key Insights](#-key-insights)
+- [Project Structure](#-project-structure)
+- [How to Use](#-how-to-use)
+- [Skills Demonstrated](#-skills-demonstrated)
+- [Business Impact](#-business-impact)
+- [Future Improvements](#-future-improvements)
+- [Author](#-author)
 
-3. Tech Stack
+---
 
-Technology	Purpose
-Power BI Desktop	Dashboard Development & Data Visualization
-Power Query	Data Cleaning & Transformation
-DAX (Data Analysis Expressions)	KPI Calculations & Measures
-Microsoft Excel / CSV	Data Source
-Bing Maps (Power BI)	Geographic Employee Distribution
-Power BI Visualizations	Interactive Charts, Cards, Maps, Slicers, Tables
+# 📌 Project Overview
 
-5. Data Source
-The dashboard is built using a structured HR Analytics Dataset containing employee-level information such as:
+The **HR Performance Monitoring Dashboard** is a Business Intelligence project built using **Power BI** to transform employee data into actionable HR insights. It provides an interactive platform for analyzing workforce performance, employee achievements, training participation, recruitment effectiveness, and regional employee distribution.
 
-Employee ID
-Department
-Gender
-Region
-Recruitment Channel
-Education
-Length of Service
-Previous Year Rating
-Number of Trainings
-Average Training Score
-Awards Won
+With dynamic filters, KPI cards, maps, and interactive charts, HR managers can quickly monitor workforce trends, evaluate employee performance, and support strategic business decisions.
 
-The dataset represents organizational workforce information used for HR reporting and performance analysis.
+---
 
-5. Features / Highlights
-📈 Executive KPI Cards
+# 🎯 Purpose
 
-Provides quick insights into overall organizational performance.
+The primary objectives of this project are to:
 
-Total Previous Year Rating
-Total Length of Service
-Total Number of Trainings
-🏆 Department Performance Analysis
+- Monitor overall employee performance.
+- Analyze department-wise achievements.
+- Track employee training participation.
+- Evaluate recruitment channel effectiveness.
+- Monitor employee distribution across regions.
+- Analyze workforce education levels.
+- Build an interactive HR dashboard for informed decision-making.
 
-Visualizes departments based on total awards won.
+---
 
-Helps identify:
+# 🛠️ Tech Stack
 
-Best-performing departments
-Departments requiring attention
-Overall contribution across business units
-🎓 Education Distribution
+| Technology | Purpose |
+|------------|---------|
+| **Power BI Desktop** | Dashboard Development |
+| **Power Query** | Data Cleaning & Transformation |
+| **DAX (Data Analysis Expressions)** | KPI Calculations & Custom Measures |
+| **Excel / CSV** | Data Source |
+| **Bing Maps** | Geographic Visualization |
+| **Data Modeling** | Relationship Management |
+| **Data Visualization** | Interactive Reports |
 
-Shows educational background across departments.
+---
 
-Useful for understanding:
+# 📂 Data Source
 
-Employee qualification distribution
-Department-wise educational diversity
-🌍 Regional Employee Analysis
+The dashboard is developed using a structured **HR Analytics Dataset** containing employee-level information.
 
-Interactive world map displaying employee distribution by region.
+### Dataset includes:
 
-Supports:
+- Employee ID
+- Gender
+- Department
+- Region
+- Education
+- Recruitment Channel
+- Previous Year Rating
+- Number of Trainings
+- Average Training Score
+- Awards Won
+- Length of Service
 
-Global workforce monitoring
-Regional HR planning
-Workforce expansion decisions
-📢 Recruitment Channel Analysis
+> **Note:** The dataset is used for educational and portfolio purposes.
 
-Compares employee counts across recruitment sources.
+---
 
-Channels include:
+# ✨ Features & Highlights
 
-Sourcing
-Referral
-Other
+## 📊 KPI Cards
 
-Helps evaluate hiring effectiveness.
+- ⭐ Total Previous Year Rating
+- 👨‍💼 Total Length of Service
+- 🎓 Total Number of Trainings
 
-🎯 Training Performance Monitor
+---
 
-Displays average training score and overall employee participation.
+## 🏆 Employee Performance Analysis
 
-Useful for measuring:
+- Department-wise Awards Won
+- Performance Comparison
+- High Performing Departments
+- Employee Achievement Monitoring
 
-Learning effectiveness
-Employee development
-Training success
-🔍 Employee-Level Drill Down
+---
 
-Interactive employee table displaying:
+## 🎓 Workforce Analysis
 
-Employee ID
-Gender
-Department
-Trainings
-Awards
-Length of Service
+- Education Distribution by Department
+- Department-wise Employee Count
+- Organizational Workforce Composition
 
-Supports detailed employee analysis.
+---
 
-🎛 Interactive Filters
+## 🌍 Regional Analysis
 
-Users can dynamically filter dashboard data using:
+- Employee Distribution by Region
+- Global Workforce Map
+- Regional Presence Analysis
 
-Employee ID Range
-Cross-filtering across visuals
+---
 
-6. Business Problem
-Human Resource departments often struggle to monitor workforce performance because employee information is scattered across multiple reports and spreadsheets.
+## 📢 Recruitment Analysis
 
-Without a centralized dashboard, it becomes difficult to:
+- Recruitment Channel Distribution
+- Employee Count by Hiring Source
+- Recruitment Effectiveness
 
-Track employee performance efficiently.
-Measure training effectiveness.
-Identify high-performing departments.
-Analyze recruitment success.
-Understand workforce distribution across regions.
-Support strategic HR decision-making.
+---
 
-Organizations require a unified HR analytics solution that transforms raw employee data into actionable business insights.
+## 📈 Training Analysis
 
-7. Dashboard Goal
-The primary goal of this dashboard is to provide HR managers and business leaders with a comprehensive, interactive, and data-driven platform to monitor workforce performance.
+- Average Training Score
+- Employee Training Participation
+- Learning & Development Monitoring
 
-The dashboard aims to:
+---
 
-Improve HR decision-making.
-Monitor employee achievements.
-Analyze departmental performance.
-Evaluate recruitment effectiveness.
-Measure training participation.
-Track employee distribution globally.
-Support workforce planning and talent management.
+## 📋 Employee Details
 
-8. Key Visuals
-The dashboard includes the following interactive visualizations:
+- Employee ID
+- Gender
+- Department
+- Number of Trainings
+- Awards Won
+- Length of Service
 
-📊 KPI Cards
-Previous Year Rating
-Length of Service
-Number of Trainings
-📈 Column Chart
-Awards Won by Department
-🥧 Pie Chart
-Education Distribution by Department
-🌍 Interactive Map
-Employee Distribution by Region
-📉 Horizontal Bar Chart
-Recruitment Channel Analysis
-🎯 Gauge Chart
-Average Training Score
-📋 Employee Detail Table
-Employee Information
-Awards
-Trainings
-Department
-Service Length
-🎚 Slicer
-Employee ID Filter
+---
 
-9. Business Impact & Insights
-Business Impact
+## 🎛️ Interactive Features
 
-This dashboard enables HR teams to move from manual reporting to data-driven decision-making.
+- Dynamic Employee ID Slicer
+- Cross Filtering
+- Interactive Visuals
+- Drill Down Analysis
+- Responsive Dashboard Layout
 
-Key business benefits include:
+---
 
-Improved employee performance monitoring.
-Better workforce planning.
-Enhanced recruitment strategy evaluation.
-Increased visibility into employee development.
-Faster executive reporting.
-Reduced manual HR reporting effort.
-Improved talent management and retention strategies.
-Key Insights
-🏆 Sales & Marketing has the highest number of awards won, indicating exceptional employee performance.
-📊 Operations and Technology departments also demonstrate strong contributions, while HR, Legal, and R&D receive comparatively fewer awards, suggesting opportunities for recognition and performance improvement.
-🌍 Employee distribution is concentrated across Europe and Asia, highlighting major workforce hubs and supporting regional resource planning.
-📢 Recruitment through Sourcing and Other channels contributes significantly more employees than Referral, indicating opportunities to strengthen employee referral programs.
-🎓 Employees from Sales & Marketing and Operations account for the largest share of educational representation, reflecting a strong concentration of skilled talent in these departments.
-📚 The organization has invested heavily in employee training, with a large cumulative number of training sessions and service years, demonstrating a focus on continuous learning and workforce development.
-🔍 Employee-level drill-down enables HR managers to identify high-performing individuals, compare training participation, and support performance reviews with detailed operational data.
+## 📸 Dashboard Preview
 
-screenshot - https://github.com/gayatri7111/HR-Performance-Monitoring-Dashboard-/blob/main/Dashboard%20.png
+<p align="center">
+  <img src="HR-Performance-Dashboard.png" alt="HR Performance Monitoring Dashboard" width="100%">
+</p>
+
+---
+
+# 🚨 Business Problem
+
+Human Resource departments often manage employee data across multiple spreadsheets and reports, making it difficult to monitor workforce performance efficiently.
+
+Challenges include:
+
+- Difficulty tracking employee achievements.
+- Limited visibility into departmental performance.
+- Inefficient monitoring of employee training.
+- Lack of insights into recruitment effectiveness.
+- Poor understanding of regional workforce distribution.
+- Time-consuming manual HR reporting.
+
+Organizations need a centralized dashboard that converts HR data into meaningful business insights for faster and smarter decision-making.
+
+---
+
+# 🎯 Dashboard Goal
+
+The goal of this dashboard is to provide HR managers and organizational leaders with a centralized platform to:
+
+- Monitor employee performance.
+- Evaluate departmental achievements.
+- Analyze training effectiveness.
+- Assess recruitment channels.
+- Track workforce distribution.
+- Improve talent management.
+- Support strategic HR planning.
+
+---
+
+# 📊 Key Insights
+
+- 🏆 **Sales & Marketing** department recorded the highest number of awards, indicating exceptional employee performance.
+- 📈 **Operations** and **Technology** departments also contributed significantly to organizational achievements.
+- 🌍 Employee distribution is concentrated across **Europe** and **Asia**, highlighting major workforce hubs.
+- 📢 **Sourcing** and **Other** recruitment channels contribute the highest number of employees compared to referrals.
+- 🎓 Sales & Marketing and Operations have the largest employee representation based on education distribution.
+- 📚 Employees have completed a significant number of training programs, reflecting the organization's strong investment in employee development.
+- 📋 Employee-level details enable HR teams to identify high-performing individuals and support performance evaluation.
+
+---
+
+# 📁 Project Structure
+
+```
+📦 HR-Performance-Monitoring-Dashboard
+│
+├── 📄 HR Performance Dashboard.pbix
+├── 📄 HR_Analytics_Data.xlsx
+├── 📄 README.md
+├── 📄 HR-Performance-Dashboard.png
+```
+
+---
+
+# 🚀 How to Use
+
+### 1. Clone this repository
+
+```bash
+git clone https://github.com/yourusername/HR-Performance-Monitoring-Dashboard.git
+```
+
+### 2. Open the `.pbix` file using **Power BI Desktop**.
+
+### 3. Refresh the dataset if required.
+
+### 4. Explore the dashboard using interactive slicers and filters.
+
+---
+
+# 📈 Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Data Modeling
+- Power Query
+- DAX Calculations
+- KPI Development
+- Dashboard Design
+- Data Visualization
+- HR Analytics
+- Business Intelligence
+- Analytical Storytelling
+
+---
+
+# ⭐ Business Impact
+
+This dashboard enables HR teams to move beyond manual reporting by providing real-time visibility into workforce performance and organizational trends.
+
+### Business Benefits
+
+- Improved employee performance monitoring.
+- Better workforce planning and resource allocation.
+- Enhanced recruitment strategy evaluation.
+- Increased visibility into employee training and development.
+- Faster executive reporting with interactive dashboards.
+- Supports data-driven HR decision-making.
+- Helps identify top-performing departments and improvement opportunities.
+
+---
+
+# 🚀 Future Improvements
+
+- Employee Attrition Analysis
+- Performance Prediction using Machine Learning
+- Attendance & Leave Analytics
+- Promotion Eligibility Dashboard
+- Salary & Compensation Analysis
+- Employee Satisfaction Dashboard
+- Drill-through Employee Profiles
+
+---
+
+# 👨‍💻 Author
+
+**Gayatri Gurav**
+
+### 📬 Connect with Me
+
+- **GitHub:** https://github.com/gayatri7111
+- **LinkedIn:** www.linkedin.com/in/gayatri-gurav-68210a291
+---
+
+## ⭐ If you found this project useful, don't forget to give it a Star!
