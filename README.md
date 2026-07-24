@@ -157,7 +157,7 @@ The dashboard is developed using a structured **HR Analytics Dataset** containin
 ## 📸 Dashboard Preview
 
 <p align="center">
-  <img src="HR-Performance-Dashboard.png" alt="HR Performance Monitoring Dashboard" width="100%">
+  <img src="[HR-Performance-Dashboard.png](https://github.com/gayatri7111/HR-Performance-Monitoring-Dashboard-/blob/main/Dashboard%20.png)" alt="HR Performance Monitoring Dashboard" width="100%">
 </p>
 
 ---
